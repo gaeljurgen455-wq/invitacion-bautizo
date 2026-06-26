@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación al Bautizo de Sheccid Aisha</title>
+    <!-- Fuentes elegantes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos Generales y Paleta de Colores */
+        :root {
+            --rosa-pastel: #F7E1E3;
+            --rosa-fuerte: #D4A3A7;
+            --dorado: #D4AF37;
+            --texto-oscuro: #5C4A4C;
+            --blanco: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FAF6F6;
+            color: var(--texto-oscuro);
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--blanco);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        /* Sección de Portada */
+        header {
+            background-color: var(--rosa-pastel);
+            padding: 60px 20px;
+            border-bottom: 3px double var(--rosa-fuerte);
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: var(--rosa-fuerte);
+            margin-bottom: 5px;
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 300;
+            margin-bottom: 25px;
+            color: #7A6668;
+        }
+
+        .apellidos {
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 5px;
+            font-weight: 300;
+            color: #7A6668;
+        }
+
+        /* Frase Emotiva */
+        .frase-container {
+            padding: 45px 30px;
+            background: linear-gradient(to bottom, var(--blanco), #FFF9F9);
+        }
+
+        .frase {
+            font-style: italic;
+            font-size: 1.05rem;
+            color: #7A6668;
+            position: relative;
+        }
+
+        /* Detalles del Evento */
+        .detalles {
+            padding: 40px 20px;
+            background-color: var(--blanco);
+        }
+
+        .fecha {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--rosa-fuerte);
+            border-top: 1px solid var(--rosa-pastel);
+            border-bottom: 1px solid var(--rosa-pastel);
+            padding: 15px 0;
+            margin: 20px 0;
+            letter-spacing: 2px;
+        }
+
+        .info-bloque {
+            margin-bottom: 35px;
+        }
+
+        .info-bloque h3 {
+            font-size: 1.1rem;
+            letter-spacing: 1.5px;
+            color: var(--dorado);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        /* Galería de Fotos (Actualizada para 10 fotos) */
+        .galeria {
+            padding: 40px 15px;
+            background-color: #FAF6F6;
+        }
+
+        .galeria h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.8rem;
+            color: var(--rosa-fuerte);
+            margin-bottom: 25px;
+        }
+
+        .fotos-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .fotos-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid var(--blanco);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+        }
+
+        /* Formulario de Confirmación (RSVP) */
+        .rsvp-seccion {
+            padding: 50px 30px;
+            background-color: var(--blanco);
+            border-top: 2px dashed var(--rosa-pastel);
+        }
+
+        .rsvp-seccion h3 {
+            font-size: 1.4rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .rsvp-seccion p {
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        input[type="text"], select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #DDD;
+            border-radius: 6px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            color: var(--texto-oscuro);
+        }
+
+        input[type="text"]:focus, select:focus {
+            outline: none;
+            border-color: var(--rosa-fuerte);
+        }
+
+        .btn-enviar {
+            width: 100%;
+            padding: 15px;
+            background-color: var(--rosa-fuerte);
+            color: var(--blanco);
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-enviar:hover {
+            background-color: #C39296;
+        }
+
+        footer {
+            padding: 35px;
+            background-color: var(--rosa-pastel);
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Portada -->
+        <header>
+            <h2>Nuestra Bendición</h2>
+            <h1>Sheccid Aisha</h1>
+            <p class="apellidos">Reyes González</p>
+        </header>
+
+        <!-- Frase -->
+        <section class="frase-container">
+            <p class="frase">
+                "Doy gracias a Dios por el don de mi vida, y a mi familia por guiarme con tanto amor. Te invito a acompañarme a celebrar el hermoso día de mi bautizo."
+            </p>
+        </section>
+
+        <!-- Detalles del Evento -->
+        <section class="detalles">
+            <p>Tenemos el honor de invitarte a compartir con nosotros este momento tan especial.</p>
+            
+            <div class="fecha">
+                SÁBADO, 1 DE AGOSTO DE 2026
+            </div>
+
+            <div class="info-bloque">
+                <h3>Ceremonia Religiosa</h3>
+                <p><strong>12:00 PM</strong></p>
+                <p>Parroquia de Nuestra Señora</p>
+                <p>Dirección de la Iglesia #123</p>
+            </div>
+
+            <div class="info-bloque">
+                <h3>Recepción</h3>
+                <p><strong>2:30 PM</strong></p>
+                <p>Salón de Eventos "El Jardín"</p>
+                <p>Dirección del festejo #456</p>
+            </div>
+        </section>
+
+        <!-- Galería de 10 Fotos -->
+        <section class="galeria">
+            <h3>Mis Primeros Momentos</h3>
+            <div class="fotos-grid">
+                <img src="img/foto1.jpg.jpeg" alt="Sheccid Aisha 1">
+                <img src="img/foto2.jpg.jpeg" alt="Sheccid Aisha 2">
+                <img src="img/foto3.jpg.jpeg" alt="Sheccid Aisha 3">
+                <img src="img/foto4.jpg.jpeg" alt="Sheccid Aisha 4">
+                <img src="img/foto5.jpg.jpeg" alt="Sheccid Aisha 5">
+                <img src="img/foto6.jpg.jpeg" alt="Sheccid Aisha 6">
+                <img src="img/foto7.jpg.jpeg" alt="Sheccid Aisha 7">
+                <img src="img/foto8.jpg.jpeg" alt="Sheccid Aisha 8">
+                <img src="img/foto9.jpg.jpeg" alt="Sheccid Aisha 9">
+                <img src="img/foto10.jpg.jpeg" alt="Sheccid Aisha 10">
+            </div>
+        </section>
+
+        <!-- Sección de Confirmación (RSVP) -->
+        <section class="rsvp-seccion">
+            <h3>Confirmar Asistencia</h3>
+            <p>Por favor, ayúdanos a planificar confirmando tu asistencia antes del 15 de julio.</p>
+            
+            <!-- RECORDATORIO: Cambia TU_CORREO_AQUÍ@gmail.com por tu correo real -->
+            <form action="https://formsubmit.co/jurgen.gael.reyes@gmail.com" method="POST">
+                
+                <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_subject" value="¡Nueva Confirmación para el Bautizo de Sheccid!">
+
+                <div class="form-group">
+                    <label for="name">Nombre de la Familia / Invitado</label>
+                    <input type="text" id="name" name="Nombre" placeholder="Ej. Familia Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="asistencia">¿Podrán asistir?</label>
+                    <select id="asistencia" name="Asistencia" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="Sí, asistiremos">Sí, con mucho gusto</option>
+                        <option value="No podremos asistir">Lo sentimos, no podremos asistir</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="pases">Pases de Adultos</label>
+                    <select id="pases" name="Adultos" required>
+                        <option value="1">1</option>
+                        <option value="2" selected>2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5 o más</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ninos">Pases de Niños</label>
+                    <select id="ninos" name="Niños">
+                        <option value="0" selected>0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Confirmación</button>
+            </form>
+        </section>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>¡Te esperamos para compartir esta gran alegría!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
